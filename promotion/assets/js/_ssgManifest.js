@@ -1,0 +1,1 @@
+self.__SSG_MANIFEST=new Set(["\u002Fsports\u002Fpopup\u002Fmobile-ticket","\u002Fsports\u002Fpopup\u002Fmobile\u002Fm-mobile-ticket","\u002Fsports\u002Fpromotion\u002F[seq]"]);self.__SSG_MANIFEST_CB&&self.__SSG_MANIFEST_CB()
